@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Tauri Debug Core (CodeLLDB)",
+      "type": "lldb",
+      "request": "launch",
+      "cargo": {
+        "args": [
+          "build",
+          "--manifest-path",
+          "src-tauri/Cargo.toml",
+          "--no-default-features"
+        ]
+      },
+      "args": [],
+      "cwd": "${workspaceFolder}/src-tauri",
+      "sourceLanguages": ["rust"]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "portpilot",
+  "productName": "PortPilot",
+  "description": "App zum automatischen Kopieren auf USB-Sticks",
+  "version": "1.1.0",
+  "license": "MIT",
+  "private": true,
+  "homepage": ".",
+  "keywords": [
+    "copy",
+    "usb",
+    "automation",
+    "files",
+    "transfer"
+  ],
+  "bugs": {
+    "url": "https://github.com/ollipy/portpilot/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ollipy/portpilot.git"
+  },
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "build ohne Bundle": "tauri build --no-bundle",
+    "node-install": "npm install",
+    "notices": "node scripts/notices.js",
+    "dist": "npm run clean-dist && npm run clean-build && npm run build && npm run notices && node scripts/dist.js",
+    "icon": "tauri icon assets/icon.svg",
+    "clean-dist": "rmdir /s /q dist >nul 2>&1|echo . >nul",
+    "clean-build": "cd src-tauri && cargo clean",
+    "node-dist": "node scripts/dist.js"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.12.4"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.12.4"
+  }
+}
