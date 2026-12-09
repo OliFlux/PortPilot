@@ -3,7 +3,7 @@ name = "portpilot"
 version = "1.1.0"
 description = "App zum automatischen Kopieren auf USB-Sticks"
 license = "MIT"
-repository = "https://github.com/ollipy/portpilot"
+repository = "https://github.com/oliflux/portpilot"
 edition = "2024"
 
 [build-dependencies]

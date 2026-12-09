@@ -3,7 +3,7 @@
   "productName": "PortPilot",
   "mainBinaryName": "portpilot",
   "version": "1.1.0",
-  "identifier": "de.ollipy.portpilot",
+  "identifier": "de.oliflux.portpilot",
   "build": {
     "frontendDist": "../ui"
   },

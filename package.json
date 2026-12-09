@@ -14,11 +14,11 @@
     "transfer"
   ],
   "bugs": {
-    "url": "https://github.com/ollipy/portpilot/issues"
+    "url": "https://github.com/oliflux/portpilot/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ollipy/portpilot.git"
+    "url": "https://github.com/oliflux/portpilot.git"
   },
   "scripts": {
     "dev": "tauri dev",
